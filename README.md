@@ -15,7 +15,7 @@ Technical presentation – Team Project IT
 | Author | Student ID | Contribution |
 |---|---|---|
 | Mbongeni Franklyn Ngwenya | 78879 | Introduction, Javalin vs Spring Boot, modules 1–4 (Maven project, starting the server, Context and handlers, JSON with Jackson), end-to-end request walkthrough, conclusions. Example application: project setup, routes, controller. |
-| Phephiswayiknosi Shongwe | 79835 | Modules 5–9 (DTO validation, error handling, layered design, JDBC and connections, testing and packaging). Example application: service, repository, database, tests. |
+| Phephiswayinkhosi Nomfundo Nkhatimulo Shongwe | 79835 | Modules 5–9 (DTO validation, error handling, layered design, JDBC and connections, testing and packaging). Example application: service, repository, database, tests. |
 
 ## Contents of the presentation
 
