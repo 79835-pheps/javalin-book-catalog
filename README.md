@@ -8,7 +8,7 @@ Technical presentation – Team Project IT
 |---|---|
 | GitHub repository | https://github.com/78879commits/javalin-book-catalog |
 | YouTube recording (unlisted) | https://youtu.be/ybrEYTY24-w|
-| PowerPoint presentation (.pptx, with speaker notes) | https://github.com/78879commits/javalin-book-catalog/blob/main/Ngwenya_78879_Javalin.pptx |
+| PowerPoint presentation (.pptx, with speaker notes) | 79835and78879javalin.pptx |
 
 ## Authors and individual contributions
 
