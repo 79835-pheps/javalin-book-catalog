@@ -1,0 +1,38 @@
+### Health check
+GET http://localhost:7070/health
+
+### List all books
+GET http://localhost:7070/api/books
+
+### Filter by author
+GET http://localhost:7070/api/books?author=bloch
+
+### Get one book
+GET http://localhost:7070/api/books/1
+
+### Unknown id -> 404
+GET http://localhost:7070/api/books/999
+
+### Not a number -> 400
+GET http://localhost:7070/api/books/abc
+
+### Create -> 201
+POST http://localhost:7070/api/books
+Content-Type: application/json
+
+{"title": "Refactoring", "author": "Martin Fowler", "year": 2018}
+
+### Invalid body -> 400 with messages
+POST http://localhost:7070/api/books
+Content-Type: application/json
+
+{"title": "", "author": "Someone", "year": 3000}
+
+### Update -> 200
+PUT http://localhost:7070/api/books/1
+Content-Type: application/json
+
+{"title": "Clean Code (2nd ed.)", "author": "Robert C. Martin", "year": 2025}
+
+### Delete -> 204
+DELETE http://localhost:7070/api/books/2
